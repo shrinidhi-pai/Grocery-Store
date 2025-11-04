@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grocery store by SSP</title>
+
+<link rel="icon" type="image/icon" href="images/favicon.PNG">
+<!-- code for font qwesome cdn -->
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+ <link rel="stylesheet" href="style.css">
+
+ <link rel="stylesheet" href="https://unpkg.com/swiper@7/swiper-bundle.min.css" />
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+</head>
+<body>
+    <header class="header">
+        <a href="#" class="logo"><i class="fa fa-shopping-basket" aria-hidden="true"></i> Grocery</a>
+
+
+        <nav class="navbar">
+            <a href="#Home">Home</a>
+            <a href="#Features">Features</a>
+            <a href="#Products">Products</a>
+            <a href="#Categories">Categories</a>
+            <a href="#Reviews">Reviews</a>
+            <a href="#Blogs">Blogs</a>
+        </nav>
+
+        <div class="icons">
+            <div class="fa fa-bars" id="menu-btn"></div>
+            <div class="fa fa-search" id="search-btn"></div>
+            <div class="fa fa-shopping-cart" id="cart-btn"></div>
+            <div class="fa fa-user" id="login-btn"></div>
+        </div>
+
+        <form class="search-form">
+            <input type="search" id="search-box" placeholder="Search Here....">
+            <label for="search-box" class="fa fa-search"></label>
+        </form>
+
+        <div class="shopping-cart">
+            <div class="box">
+                <i class="fa fa-trash"></i>
+                
+                <img src="images/cart-img-1.png" alt="">
+                <div class="content">
+                    <h3>watermelon</h3>
+                    <span class="price">$5.99</span>
+                    <span class="Quantity">Qty : 1</span>
+                </div>
+            </div>
+
+            <div class="box">
+                <i class="fa fa-trash"></i>
+                
+                <img src="images/cart-img-2.png" alt="">
+                <div class="content">
+                    <h3>onion</h3>
+                    <span class="price">$4.99</span>
+                    <span class="Quantity">Qty : 2</span>
+                </div>
+            </div>
+
+            <div class="box">
+                <i class="fa fa-trash"></i>
+                
+                <img src="images/cart-img-3.png" alt="">
+                <div class="content">
+                    <h3>chicken</h3>
+                    <span class="price">$6.99</span>
+                    <span class="Quantity">Qty : 2</span>
+                </div>
+            </div>
+
+            <div class="total">total: $29.95/- </div>
+            <a href="#" class="btn">Checkout </a>
+        </div>
+
+        <form action="#" class="login-form">
+            <h3>Login now</h3>
+            <input type="email" placeholder=" your email" class="box">
+            <input type="password" placeholder=" your password" class="box">
+            <p>Forget your Password <a href="#">Click Here </a> </p>
+            <p>Don't have an account <a href="#">Create now </a> </p>
+            <input type="submit" value="Login now" class="btn">
+        </form>
+    </header>
+
+    <!-- banner section -->
+     <section class="home" id="Home">
+        <div class="content">
+            <h3>Fresh and <span>Organic</span></Organic> products For You</h3>
+            <p>A Smart Grocery App To Shop Fresh Items Anytime, Anywhere.Get All Your Daily Essentials With Just A Tap</p>
+            <a href="#" class="btn" >shop now</a>
+        </div>
+  </section>
+
+  <!-- feature section  -->
+   <section class="features" id="Features" >
+    <h1 class="heading">our <span>features</span></h1>
+
+    <div class="box-container">
+        <div class="box">
+            <img src="images/feature-img-1.png" alt="">
+            <h3>Fresh And Organic</h3>
+            <p>Enjoy Fresh And Organic Products Straight From Trusted Sources</p>
+            <a href="#" class="btn">read more</a>
+        </div>
+                <div class="box">
+            <img src="images/feature-img-2.png" alt="">
+            <h3>Free Delivery</h3>
+            <p>Enjoy fast, reliable shipping at no extra cost with our Free Delivery service.</p>
+            <a href="#" class="btn">read more</a>
+        </div>
+                <div class="box">
+            <img src="images/feature-img-3.png" alt="">
+            <h3>Easy Payments</h3>
+            <p>Enjoy a smooth and secure checkout experience with our Easy Payments option.</p>
+            <a href="#" class="btn">read more</a>
+        </div>
+    </div>
+   </section>
+
+   <!--our products section -->
+   <section class="products" id="Products">
+    <h1 class="heading">our <span>products</span></h1>
+
+    <div class="swiper product-slider">
+        <div class="swiper-wrapper">
+            <div class="swiper-slide box">
+                <img src="images/product-1.png " alt="">
+                <h1>Fresh Orange</h1>
+                <div class="price"> $4.99/-- $$6.99/-</div>
+                <div class="stars">
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star-half"></i>
+                </div>
+                <a href="#" class="btn">Add to cart</a>
+            </div>
+
+            <div class="swiper-slide box">
+                <img src="images/product-2.png " alt="">
+                <h1>Fresh Orange</h1>
+                <div class="price"> $4.99/-- $$6.99/-</div>
+                <div class="stars">
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star-half"></i>
+                </div>
+                <a href="#" class="btn">Add to cart</a>
+            </div>
+
+            <div class="swiper-slide box">
+                <img src="images/product-3.png " alt="">
+                <h1>Fresh Orange</h1>
+                <div class="price"> $4.99/-- $$6.99/-</div>
+                <div class="stars">
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star-half"></i>
+                </div>
+                <a href="#" class="btn">Add to cart</a>
+            </div>
+
+            
+        </div>
+    </div>
+
+
+    <div class="swiper product-slider">
+        <div class="swiper-wrapper">
+            <div class="swiper-slide box">
+                <img src="images/product-4.png " alt="">
+                <h1>Fresh Orange</h1>
+                <div class="price"> $4.99/-- $$6.99/-</div>
+                <div class="stars">
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star-half"></i>
+                </div>
+                <a href="#" class="btn">Add to cart</a>
+            </div>
+
+            <div class="swiper-slide box">
+                <img src="images/product-5.png " alt="">
+                <h1>Fresh Orange</h1>
+                <div class="price"> $4.99/-- $$6.99/-</div>
+                <div class="stars">
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star-half"></i>
+                </div>
+                <a href="#" class="btn">Add to cart</a>
+            </div>
+
+            <div class="swiper-slide box">
+                <img src="images/product-6.png " alt="">
+                <h1>Fresh Orange</h1>
+                <div class="price"> $4.99/-- $$6.99/-</div>
+                <div class="stars">
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star-half"></i>
+                </div>
+                <a href="#" class="btn">Add to cart</a>
+            </div>
+
+        </div>
+    </div>
+   </section>
+
+   <!-- catogeries -->
+    <section class="categories" id="Categories">
+        <h1 class="heading">Product <span>categories</span></h1>
+
+        <div class="box-container">
+            <div class="box">
+                <img src="images/cat-1.png" alt="">
+                <h3>Vegetables</h3>
+                <p>Upto 45% off</p>
+                <a href="#" class="btn">shop now</a>
+            </div>
+
+             <div class="box">
+                <img src="images/cat-2.png" alt="">
+                <h3>Fresh Fruits</h3>
+                <p>Upto 45% off</p>
+                <a href="#" class="btn">shop now</a>
+            </div>
+
+             <div class="box">
+                <img src="images/cat-3.png" alt="">
+                <h3>Dairy products</h3>
+                <p>Upto 45% off</p>
+                <a href="#" class="btn">shop now</a>
+            </div>
+
+             <div class="box">
+                <img src="images/cat-4.png" alt="">
+                <h3>fresh meat</h3>
+                <p>Upto 45% off</p>
+                <a href="#" class="btn">shop now</a>
+            </div>
+
+        </div>
+    </section>
+    <!-- customer review -->
+
+    <section class="review" id="Reviews">
+        <h1 class="heading">customer's <span>Review</span></h1>
+
+        <div class="swiper review-slider">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide box">
+                    <img src="images/pic-1.png" alt="">
+                    <p>Fresh produce every time! This store has completely changed the way I shop for groceries.</p>
+                    <h3>John Doe</h3>
+                <div class="stars">
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star-half"></i>
+                </div>
+                </div>
+
+                 <div class="swiper-slide box">
+                    <img src="images/pic-2.png" alt="">
+                    <p>Fast delivery and top-quality items. I never have to worry about missing anything.</p>
+                    <h3>Emilia kerr</h3>
+                <div class="stars">
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                </div>
+                </div>
+
+                 <div class="swiper-slide box">
+                    <img src="images/pic-3.png" alt="">
+                    <p>The fruits and veggies are super fresh! It's like going to the market without leaving home.</p>
+                    <h3>Justin roy</h3>
+                <div class="stars">
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star-half"></i>
+                </div>
+                </div>
+
+                 <div class="swiper-slide box">
+                    <img src="images/pic-4.png" alt="">
+                    <p>Easy to use, great prices, and always reliable. This is my go-to grocery store now!.</p>
+                    <h3>Rozy linda</h3>
+                <div class="stars">
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- blog -->
+     <section class="blogs" id="Blogs">
+        <h1 class="heading">Our <span>Blogs</span></h1>
+        <div class="box-container">
+            <div class="box">
+                <img src="images/blog-1.jpg" alt="">
+                <div class="content">
+                    <div class="icons">
+                        <a href="#"><i class="fa fa-user"></i> By user</a>
+                        <a href="#"><i class="fa fa-calendar"></i> 1st May,2021</a>
+
+                    </div>
+                    <h3>Fresh And Organic vegetables And Fruits</h3>
+                    <p>Discover the benefits of choosing fresh and organic vegetables and fruits for a healthier, tastier lifestyle.</p>
+                    <a href="#" class="btn">Read more</a>
+
+                    <p></p>
+                </div>
+            </div>
+
+             <div class="box">
+                <img src="images/blog-3.jpg" alt="">
+                <div class="content">
+                    <div class="icons">
+                        <a href="#"><i class="fa fa-user"></i> By user</a>
+                        <a href="#"><i class="fa fa-calendar"></i> 1st May,2021</a>
+
+                    </div>
+                    <h3>Fresh And Organic vegetables And Fruits</h3>
+                    <p>Discover the benefits of choosing fresh and organic vegetables and fruits for a healthier, tastier lifestyle.</p>
+                    <a href="#" class="btn">Read more</a>
+
+                    <p></p>
+                </div>
+            </div>
+
+             <div class="box">
+                <img src="images/blog-3.jpg" alt="">
+                <div class="content">
+                    <div class="icons">
+                        <a href="#"><i class="fa fa-user"></i> By user</a>
+                        <a href="#"><i class="fa fa-calendar"></i> 1st May,2021</a>
+
+                    </div>
+                    <h3>Fresh And Organic vegetables And Fruits</h3>
+                    <p>Discover the benefits of choosing fresh and organic vegetables and fruits for a healthier, tastier lifestyle.</p>
+                    <a href="#" class="btn">Read more</a>
+
+                    <p></p>
+                </div>
+            </div>
+        </div>
+     </section>
+
+     <!-- Footer -->
+      <section class="footer">
+        <div class="box-container">
+            <div class="box">
+                <h3>Groco <i class="fa fa-shopping-basket"></i></h3>
+                <p>Feel Free To Follow Us On Our Social media Handlers All The Links Are Open Below</p>
+
+                <div class="share">
+                    <a href="#" class="fa fa-facebook"></a>
+                    <a href="#" class="fa fa-twitter"></a>
+                    <a href="#" class="fa fa-instagram"></a>
+                    <a href="#" class="fa fa-linkedin"></a>
+                </div>
+
+            </div>
+
+            <div class="box">
+                <h3>Conatct Info</h3>
+                <a href="#" class="fa fa-links"> <i class="fa fa-phone"></i>+91 9591862188</a>
+                <a href="#" class="fa fa-links"> <i class="fa fa-phone"></i>+91 9141857001</a>
+                <a href="#" class="fa fa-links"> <i class="fa fa-envelope"></i>info@example.com</a>
+                <a href="#" class="fa fa-links"> <i class="fa fa-map-marker"></i>Bengaluru, karnataka</a>
+                
+
+            </div>
+
+            <div class="box">
+                <h3>Quick Links<i class="fa fa-shopping-basket"></i></h3>
+                <a href="#" class="links"> <i class="fa fa-arrow-right"></i>Home</a>
+                <a href="#" class="links"> <i class="fa fa-arrow-right"></i>Features</a>
+                <a href="#" class="links"> <i class="fa fa-arrow-right"></i>Products</a>
+                <a href="#" class="links"> <i class="fa fa-arrow-right"></i>Categories</a>
+                <a href="#" class="links"> <i class="fa fa-arrow-right"></i>Reviews</a>
+                <a href="#" class="links"> <i class="fa fa-arrow-right"></i>Blogs</a>
+
+            </div>
+
+            <div class="box">
+                <h3>Newsletter</h3>
+                <p>Subscribe For Latest Updates</p>
+                <input type="email" placeholder="your Email" class="email">
+                <input type="submit" value="Subscribe" class="btn">
+                <img src="images/payment.png" class="payment-img">
+
+                
+        </div>
+
+        
+      </section>
+      <div class="credit">Created By <span>SSP</span> | All Rights Reserved</div>
+
+    
+
+
+
+
+
+
+
+
+
+
+
+    <script src="https://unpkg.com/swiper@7/swiper-bundle.min.js"></script>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
